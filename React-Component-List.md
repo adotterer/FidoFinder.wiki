@@ -2,9 +2,9 @@
 * Inbox / Home
 * Map
 * Hamburger menu
-* * change status input
-* * my profile
-* * my dogs
+** change status input
+** my profile
+** my dogs
 
 ## Inbox
 * Displays all recent conversations
