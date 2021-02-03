@@ -10,13 +10,13 @@
 * The user can upload and delete photos
 * The users can set a "status" which advertises what they are looking for (ie "seeking play-dates with other small breed dogs", "looking to socialize 18 week puppy")
 * * This feature will display on the map and "banner" of each chat component so other users can easily see it
-* Each of the dogs have their own profile with their doggy details
+* Each of the dogs have their own profile with doggy details
 
 ## Chat system
-* User's are able to start conversations with each other to set up their own play-dates
+* Users are able to start conversations with each other to set up their own play-dates
 
 ## Find More Friends
-* Shows users with dogs in their area that can start conversations with
+* A feature that shows other dogs/dog-owners in your area who you can start conversations with
 
 ## ~ Stretch Goals ~ 
 * Other users will be able to see if you are online
