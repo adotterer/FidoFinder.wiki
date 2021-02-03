@@ -1,1 +1,1 @@
-![](https://github.com/adotterer/PupHub/blob/main/pubHub_schema.png)
+![](https://github.com/adotterer/PupHub/blob/main/pupHub_schema.png)
