@@ -1,4 +1,6 @@
-Welcome to the PupHub wiki!
+# Welcome to the PupHub Wiki!
+
+***
 
 [Database Schema](https://github.com/adotterer/PupHub/wiki/Database-Schema)
 
