@@ -52,6 +52,10 @@
 
 * Gets all conversations relevant to the authorized user
 
+### `GET` /api/users/find
+
+* Finds other users near the authorized user
+
 ### `PATCH` /api/users/:id
 
 * Updates information on a user profile
