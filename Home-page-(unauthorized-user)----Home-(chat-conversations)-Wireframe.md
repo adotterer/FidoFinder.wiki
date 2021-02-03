@@ -1,1 +1,0 @@
-![](https://github.com/adotterer/PupHub/blob/main/home_page_wireframe.png)
