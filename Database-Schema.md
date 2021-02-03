@@ -1,1 +1,1 @@
-![](https://github.com/adotterer/PupHub/blob/main/pupHub_schema.png)
+![](https://dbdesigner.page.link/sRYNcgvDo7FaiWNK7)
