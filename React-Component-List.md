@@ -2,11 +2,16 @@
 * Inbox / Home
 * Map
 * Hamburger menu
+* * change status input
 * * my profile
 * * my dogs
 
 ## Inbox
 * Displays all recent conversations
+
+## ConversationHeader
+* Represents each conversation with other users in the authorized user's Inbox component
+* Displays user's status and latest message between the 2 users
 
 ## FindFriendsReel
 * A reel of nearby users that the user has not started a conversation with
