@@ -23,5 +23,6 @@
 * React Native app phone app
 * The browser asks for the user's location
 * User's can have a "friends" list to easily access those conversation 
+* Chat rooms with more than 2 users
 
 
