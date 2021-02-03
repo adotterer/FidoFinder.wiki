@@ -16,7 +16,7 @@
 * User's are able to start conversations with each other to set up their own play-dates
 
 ## Find More Friends
-* Shows users with dogs in their area that can match 
+* Shows users with dogs in their area that can start conversations with
 
 ## ~ Stretch Goals ~ 
 * Other users will be able to see if you are online
