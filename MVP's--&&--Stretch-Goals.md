@@ -15,8 +15,6 @@
 ## Chat system
 * Users are able to start conversations with each other to set up their own play-dates
 
-## Find More Friends
-* A feature that shows other dogs/dog-owners in your area who you can start conversations with
 
 ## ~ Stretch Goals ~ 
 * Other users will be able to see if you are online
@@ -24,5 +22,6 @@
 * The browser asks for the user's location
 * User's can have a "friends" list to easily access those conversation 
 * Chat rooms with more than 2 users
+* Find More Friends: A feature that shows other dogs/dog-owners in your area who you can start conversations with
 
 
