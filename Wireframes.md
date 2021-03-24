@@ -1,5 +1,5 @@
-![](https://github.com/adotterer/PupHub/blob/main/home_page_wireframe.png)
+![](https://github.com/adotterer/FidoFinder/blob/main/resources/home_page_wireframe.png)
 
-![](https://github.com/adotterer/PupHub/blob/main/hamburger_find_friends.png)
+![](https://github.com/adotterer/FidoFinder/blob/main/resources/hamburger_find_friends.png)
 
-![](https://github.com/adotterer/PupHub/blob/main/map_conversation_Thread.png)
+![](https://github.com/adotterer/FidoFinder/blob/main/resources/map_conversation_Thread.png)
