@@ -1,4 +1,4 @@
-# Welcome to the PupHub Wiki!
+# Welcome to the FidoFinder Wiki!
 
 ***
 
